@@ -1,0 +1,2 @@
+- [Home](Home)
+- [Chat commands](Commands)
