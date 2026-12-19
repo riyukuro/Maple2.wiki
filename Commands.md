@@ -2,7 +2,7 @@
 
 The server has a set of chat commands for game masters and server operators, plus a few every player has. This page lists every one of them, with its arguments and options. It is generated from the server code, so it matches what the server accepts.
 
-*Generated from the code at commit `e83dbf6b7`.*
+*Generated from the code at commit `6083909b2`.*
 
 ## Running a command
 
@@ -1004,7 +1004,7 @@ Usage: `/freecam [options]`
 
 | Option | Type | Default | Description |
 | --- | --- | --- | --- |
-| `toggle` | text | `on` | Enable free cam. "on" or "off" Typed without dashes. |
+| `toggle` | text | `on` | Enable free cam. "on" or "off". Typed without dashes. |
 
 #### `/home`
 
